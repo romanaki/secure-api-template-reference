@@ -1,1 +1,1 @@
-# secure-api-template-reference
+# Secure API Template reference project.
